@@ -1,2 +1,132 @@
-# healthcare-security-system
-AI-powered healthcare security system using autonomous agents to detect ransomware and prevent data leaks in real time. Combines deep learning, anomaly detection, and predictive analytics with a live dashboard and threat simulation for proactive cyber defense.
+# AI-Powered Healthcare Security System
+
+Autonomous AI agents protecting healthcare data from ransomware attacks and data leaks in real-time.
+
+---
+
+## 🚀 Features
+
+* 🤖 **Autonomous AI Agents**: Independent agents for threat detection and response
+* 🛡️ **Ransomware Detection**: Deep learning-based file behavior analysis
+* 🔍 **Data Leak Prevention**: Multi-model anomaly detection and classification
+* ⚡ **Real-time Monitoring**: Continuous tracking of system activities
+* 🧪 **Threat Simulation**: Simulate ransomware attacks and data breaches
+* 📊 **Live Dashboard**: Interactive UI for monitoring threats and system status
+
+---
+
+## 🏗️ Project Structure
+
+```
+HEALTHCARE_SECURITY_SYSTEM/
+│
+├── models/                         # Trained ML models
+│   ├── dataleak_detector_*.pkl
+│   ├── ransomware_detector.h5
+│   └── threat_classifier.h5
+│
+├── static/
+│   ├── script.js
+│   └── style.css
+│
+├── templates/
+│   └── dashboard.html
+│
+├── test_files/                     # Files for attack simulation
+│
+├── agent_a.py                      # Ransomware detection agent
+├── agent_b.py                      # Data leak prevention agent
+├── app.py                          # Backend server (Flask)
+├── model_training.py               # Model training scripts
+├── run_complete_system.py          # Main execution script
+│
+├── __pycache__/
+└── requirements.txt
+```
+
+---
+
+## ⚙️ Installation
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/anubhhv/healthcare-security-system.git
+   cd healthcare-security-system
+   ```
+
+2. Install dependencies:
+
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+3. Run the system:
+
+   ```bash
+   python run_complete_system.py
+   ```
+
+4. Open the dashboard:
+
+   * Visit `http://127.0.0.1:5000` in your browser
+
+---
+
+## 📈 Usage
+
+* Launch the system to start monitoring
+* Use the dashboard to view threats and system status
+* Simulate attacks:
+
+  * `[R]` Ransomware attack
+  * `[D]` Data breach
+* Observe real-time agent responses and alerts
+
+---
+
+## 🤖 AI Agents
+
+### Agent A – Breach Defense
+
+* Detects ransomware using neural network models
+* Analyzes file behavior and entropy patterns
+
+### Agent B – Data Leak Prevention
+
+* Combines anomaly detection and classification
+* Prevents unauthorized data access and exfiltration
+
+---
+
+## 🧠 Technologies Used
+
+* Python
+* TensorFlow / Keras
+* Scikit-learn
+* Flask
+* HTML, CSS, JavaScript
+
+---
+
+## 🔐 Security Concepts
+
+* Zero-trust inspired architecture
+* Predictive threat detection
+* Autonomous response mechanisms
+* Real-time anomaly monitoring
+
+---
+
+## 🤝 Contributing
+
+1. Fork the repository
+2. Create a new branch
+3. Make your changes
+4. Submit a pull request
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License.
