@@ -10,7 +10,7 @@ Autonomous AI agents protecting healthcare data from ransomware attacks and data
 * 🛡️ **Ransomware Detection**: Deep learning-based file behavior analysis
 * 🔍 **Data Leak Prevention**: Multi-model anomaly detection and classification
 * ⚡ **Real-time Monitoring**: Continuous tracking of system activities
-* 🧪 **Threat Simulation**: Simulate ransomware attacks and data breaches
+* 🧪 **Threat Simulation**: Simulate ransomware attacks and data breaches (test files generated automatically)
 * 📊 **Live Dashboard**: Interactive UI for monitoring threats and system status
 
 ---
@@ -20,7 +20,7 @@ Autonomous AI agents protecting healthcare data from ransomware attacks and data
 ```
 HEALTHCARE_SECURITY_SYSTEM/
 │
-├── models/                         # Trained ML models
+├── models/                         # Trained ML models (auto-generated after training)
 │   ├── dataleak_detector_*.pkl
 │   ├── ransomware_detector.h5
 │   └── threat_classifier.h5
@@ -32,7 +32,7 @@ HEALTHCARE_SECURITY_SYSTEM/
 ├── templates/
 │   └── dashboard.html
 │
-├── test_files/                     # Files for attack simulation
+├── test_files/                     # Auto-generated during threat simulation
 │
 ├── agent_a.py                      # Ransomware detection agent
 ├── agent_b.py                      # Data leak prevention agent
@@ -61,13 +61,19 @@ HEALTHCARE_SECURITY_SYSTEM/
    pip install -r requirements.txt
    ```
 
-3. Run the system:
+3. Train models (if not already available):
+
+   ```bash
+   python model_training.py
+   ```
+
+4. Run the system:
 
    ```bash
    python run_complete_system.py
    ```
 
-4. Open the dashboard:
+5. Open the dashboard:
 
    * Visit `http://127.0.0.1:5000` in your browser
 
@@ -77,10 +83,10 @@ HEALTHCARE_SECURITY_SYSTEM/
 
 * Launch the system to start monitoring
 * Use the dashboard to view threats and system status
-* Simulate attacks:
+* Click simulation buttons to:
 
-  * `[R]` Ransomware attack
-  * `[D]` Data breach
+  * Generate test files automatically
+  * Trigger ransomware or data breach scenarios
 * Observe real-time agent responses and alerts
 
 ---
